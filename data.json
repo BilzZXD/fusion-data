@@ -1,0 +1,18 @@
+{
+  "players": [
+    {"name": "NABIL", "team": "V1"},
+    {"name": "ARUL", "team": "V1"},
+    {"name": "TAMA", "team": "V1"},
+    {"name": "MARSHA", "team": "V1"},
+    {"name": "ZAYNE", "team": "V1"},
+    {"name": "ZEN", "team": "V1"},
+    {"name": "FERDI", "team": "V2"},
+    {"name": "EDO", "team": "V2"},
+    {"name": "IQBAL", "team": "V2"},
+    {"name": "IQBAL WIZ", "team": "V2"},
+    {"name": "YUDA", "team": "V2"},
+    {"name": "EPIN", "team": "V2"}
+  ],
+  "kas": [],
+  "acts": []
+}
